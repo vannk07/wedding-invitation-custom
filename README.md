@@ -1,5 +1,5 @@
 # Wedding Digital Invitation - 💍
-# update
+# resource: https://github.com/salmanagustian/wedding-digital-invitation?tab=readme-ov-file#
 
 <img src="docs.png" width="100%" alt="Docs">
 
